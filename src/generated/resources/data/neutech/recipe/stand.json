@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "#minecraft:wooden_fences",
+    "S": "minecraft:smooth_stone_slab"
+  },
+  "pattern": [
+    "SSS",
+    " # ",
+    "SSS"
+  ],
+  "result": {
+    "id": "neutech:stand"
+  }
+}
